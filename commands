@@ -1,0 +1,23 @@
+ros2 run orbslam3 mono /home/robot/vslam_ws/src/orbslam3_ros2/vocabulary/ORBvoc.txt /home/robot/vslam_ws/src/orbslam3_ros2/config/monocular/TUM1.yaml 
+
+ros2 run v4l2_camera v4l2_camera_node --ros-args -p video_device:="/dev/video0" --remap image_raw:=/camera
+
+
+
+
+
+
+
+
+
+
+
+
+ros2 run v4l2_camera v4l2_camera_node --ros-args -p video_device:="/dev/video0"
+
+
+ros2 run usb_cam usb_cam_node_exe
+
+ros2 run image_tools cam2image -t camera
+
+sudo apt install libraspberrypi-bin v4l-utils ros-foxy-v4l2-camera ros-foxy-image-transport-plugins
